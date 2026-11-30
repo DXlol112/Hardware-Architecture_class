@@ -16,6 +16,7 @@
 | 8 | — | [Устройство видеокарты и пропускная способность VRAM](lesson_08/hw/hw.md) |
 | 9 | — | [Блок питания и система охлаждения ПК](lesson_09/hw/hw.md) |
 | 10 | [Практика BIOS/UEFI](lesson_10/class/uefi-practice.md) | — |
+| 11 | [Аппаратная виртуализация](lesson_11/class/hardware-virtualization.md) | [Аппаратная виртуализация](lesson_11/hw/Аппаратная%20виртуализация.md) |
 
 ## Контрольные работы
 
@@ -206,6 +207,11 @@
 ├── lesson_10/
 │   └── class/
 │       └── uefi-practice.md
+├── lesson_11/
+│   ├── class/
+│   │   └── hardware-virtualization.md
+│   └── hw/
+│       └── Аппаратная виртуализация.md
 ├── LICENSE.md
 └── README.md
 ```
