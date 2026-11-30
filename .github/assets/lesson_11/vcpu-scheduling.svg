@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="800" height="400">
+  <rect width="100%" height="100%" rx="10" fill="#0f1730" />
+  <text x="20" y="24" fill="#8fa0c9" font-size="11" font-family="sans-serif">ГОСТЕВАЯ ОС видит 6 vCPU</text>
+  <g>
+    <rect x="20" y="36" width="46" height="34" rx="7" fill="rgb(77,208,225)" stroke="#4dd0e1" stroke-width="1.4" fill-opacity=".16" />
+    <rect x="74" y="36" width="46" height="34" rx="7" fill="rgb(77,208,225)" stroke="#4dd0e1" stroke-width="1.4" fill-opacity=".16" />
+    <rect x="128" y="36" width="46" height="34" rx="7" fill="rgb(77,208,225)" stroke="#4dd0e1" stroke-width="1.4" fill-opacity=".16" />
+    <rect x="182" y="36" width="46" height="34" rx="7" fill="rgb(77,208,225)" stroke="#4dd0e1" stroke-width="1.4" fill-opacity=".16" />
+    <rect x="236" y="36" width="46" height="34" rx="7" fill="rgb(77,208,225)" stroke="#4dd0e1" stroke-width="1.4" fill-opacity=".16" />
+    <rect x="290" y="36" width="46" height="34" rx="7" fill="rgb(77,208,225)" stroke="#4dd0e1" stroke-width="1.4" fill-opacity=".16" />
+  </g>
+  <text x="200" y="96" text-anchor="middle" fill="#c8d4ef" font-size="11" font-family="sans-serif">Планировщик гипервизора</text>
+  <path d="M200 103 V114 M50 126 V114 H350 V126 M150 114 V126 M250 114 V126" fill="none" stroke="#ffb74d" stroke-width="2"/>
+  <g fill="#163735" stroke="#5ddb8a" stroke-width="1.4">
+    <rect x="24" y="126" width="52" height="30" rx="7"/>
+    <rect x="124" y="126" width="52" height="30" rx="7"/>
+    <rect x="224" y="126" width="52" height="30" rx="7"/>
+    <rect x="324" y="126" width="52" height="30" rx="7"/>
+  </g>
+  <text x="200" y="173" text-anchor="middle" fill="#a9f0c4" font-size="10" font-family="sans-serif">Четыре физических ядра</text>
+  <text x="200" y="190" text-anchor="middle" fill="#c8d4ef" font-size="9.5" font-family="sans-serif">6 vCPU на 4 ядра = переподписка 1,5×</text>
+</svg>

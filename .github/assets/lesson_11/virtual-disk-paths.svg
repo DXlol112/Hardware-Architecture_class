@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="800" height="400">
+  <rect width="100%" height="100%" rx="10" fill="#0f1730" />
+  <text x="20" y="24" fill="#c8d4ef" font-size="11" font-family="sans-serif">Виртуальные контроллеры диска</text>
+  <rect x="20" y="40" width="150" height="56" rx="9" fill="rgb(255,107,107)" stroke="#ff6b6b" stroke-width="1.3" fill-opacity=".1" />
+  <text x="95" y="62" text-anchor="middle" fill="#ffb3b3" font-size="9.5" font-weight="700" font-family="sans-serif">ЭМУЛЯЦИЯ</text>
+  <text x="95" y="80" text-anchor="middle" fill="#ffb3b3" font-size="9" font-family="sans-serif">IDE · SATA</text>
+  <rect x="20" y="108" width="150" height="56" rx="9" fill="rgb(93,219,138)" stroke="#5ddb8a" stroke-width="1.3" fill-opacity=".12" />
+  <text x="95" y="130" text-anchor="middle" fill="#a9f0c4" font-size="9.5" font-weight="700" font-family="sans-serif">ПАРАВИРТУАЛИЗАЦИЯ</text>
+  <text x="95" y="148" text-anchor="middle" fill="#a9f0c4" font-size="9" font-family="sans-serif">virtio-blk · virtio-scsi</text>
+  <path d="M170 68 H195 V136 H170 M195 102 H215" fill="none" stroke="#9fadd3" stroke-width="1.5"/>
+  <rect x="215" y="66" width="165" height="72" rx="11" fill="#172a46" stroke="#4dd0e1" stroke-width="1.3"/>
+  <text x="297" y="98" text-anchor="middle" fill="#e8eeff" font-size="11" font-weight="700" font-family="sans-serif">Хранилище хоста</text>
+  <text x="297" y="116" text-anchor="middle" fill="#c8d4ef" font-size="10" font-family="sans-serif">Файл образа или том</text>
+</svg>

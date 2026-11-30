@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="800" height="400">
+  <rect width="100%" height="100%" rx="10" fill="#0f1730" />
+  <text x="20" y="24" fill="#8fa0c9" font-size="11" font-family="sans-serif">ТРАНСЛЯЦИЯ АДРЕСОВ</text>
+  <rect x="20" y="42" width="100" height="40" rx="8" fill="rgb(77,208,225)" stroke="#4dd0e1" stroke-width="1.4" fill-opacity=".14" />
+  <text x="70" y="67" text-anchor="middle" fill="#9fe8f5" font-size="10" font-weight="700" font-family="sans-serif">GVA</text>
+  <rect x="150" y="42" width="100" height="40" rx="8" fill="rgb(255,183,77)" stroke="#ffb74d" stroke-width="1.4" fill-opacity=".14" />
+  <text x="200" y="67" text-anchor="middle" fill="#ffd89b" font-size="10" font-weight="700" font-family="sans-serif">GPA</text>
+  <rect x="280" y="42" width="100" height="40" rx="8" fill="rgb(93,219,138)" stroke="#5ddb8a" stroke-width="1.4" fill-opacity=".14" />
+  <text x="330" y="67" text-anchor="middle" fill="#a9f0c4" font-size="10" font-weight="700" font-family="sans-serif">HPA</text>
+  <path d="M122 62 L148 62" stroke="#8fa0c9" stroke-width="1.6" />
+  <path d="M252 62 L278 62" stroke="#8fa0c9" stroke-width="1.6" />
+  <text x="200" y="110" text-anchor="middle" fill="#b388ff" font-size="10" font-family="sans-serif">EPT / NPT — аппаратно</text>
+  <text x="20" y="150" fill="#8fa0c9" font-size="11" font-family="sans-serif">ПЕРЕПОДПИСКА ПАМЯТИ</text>
+  <rect x="20" y="160" width="170" height="26" rx="7" fill="rgb(93,219,138)" stroke="#5ddb8a" stroke-width="1.2" fill-opacity=".16" />
+  <text x="105" y="177" text-anchor="middle" fill="#a9f0c4" font-size="9" font-family="sans-serif">используемые страницы</text>
+  <rect x="196" y="160" width="184" height="26" rx="7" fill="rgb(255,107,107)" stroke="#ff6b6b" stroke-width="1.2" fill-opacity=".14" />
+  <text x="288" y="177" text-anchor="middle" fill="#ffb3b3" font-size="9" font-family="sans-serif">баллон / своп</text>
+</svg>
