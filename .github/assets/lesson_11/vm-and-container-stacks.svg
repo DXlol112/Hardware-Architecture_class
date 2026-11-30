@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" width="800" height="260" role="img" aria-labelledby="title">
+  <title id="title">Виртуальные машины с собственными ядрами и контейнеры с общим ядром</title>
+  <rect width="800" height="260" rx="14" fill="#0f1730"/>
+  <g fill="#172a46" stroke="#4dd0e1">
+    <rect x="26" y="52" width="176" height="44" rx="7"/>
+    <rect x="210" y="52" width="176" height="44" rx="7"/>
+    <rect x="414" y="52" width="176" height="44" rx="7"/>
+    <rect x="598" y="52" width="176" height="44" rx="7"/>
+    <rect x="26" y="104" width="176" height="48" rx="7"/>
+    <rect x="210" y="104" width="176" height="48" rx="7"/>
+  </g>
+  <rect x="26" y="160" width="360" height="48" rx="7" fill="#2b2449" stroke="#b388ff"/>
+  <rect x="414" y="104" width="360" height="48" rx="7" fill="#2b2449" stroke="#b388ff"/>
+  <rect x="414" y="160" width="360" height="48" rx="7" fill="#332846" stroke="#ffb74d"/>
+  <g fill="#163735" stroke="#5ddb8a">
+    <rect x="26" y="216" width="360" height="30" rx="7"/>
+    <rect x="414" y="216" width="360" height="30" rx="7"/>
+  </g>
+  <g text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#e8eeff">
+    <text x="206" y="34" font-size="19" font-weight="700">Две виртуальные машины</text>
+    <text x="594" y="34" font-size="19" font-weight="700">Два контейнера</text>
+    <text x="114" y="80">Приложение A</text>
+    <text x="298" y="80">Приложение B</text>
+    <text x="502" y="80">Приложение A + libs</text>
+    <text x="686" y="80">Приложение B + libs</text>
+    <text x="114" y="125">Ядро гостевой ОС A</text>
+    <text x="114" y="142" font-size="12" fill="#9fe8f5">Виртуальная машина A</text>
+    <text x="298" y="125">Ядро гостевой ОС B</text>
+    <text x="298" y="142" font-size="12" fill="#9fe8f5">Виртуальная машина B</text>
+    <text x="594" y="133">Среда выполнения · namespaces · cgroups</text>
+    <text x="206" y="190">Гипервизор</text>
+    <text x="594" y="190">Общее ядро хостовой ОС</text>
+    <text x="206" y="237" font-size="13">Аппаратное обеспечение</text>
+    <text x="594" y="237" font-size="13">Аппаратное обеспечение</text>
+  </g>
+</svg>

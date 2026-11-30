@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 290" width="800" height="290" role="img" aria-labelledby="title">
+  <title id="title">Слои гипервизоров первого и второго типа</title>
+  <rect width="800" height="290" rx="14" fill="#0f1730"/>
+  <g fill="#172a46" stroke="#4dd0e1">
+    <rect x="26" y="52" width="360" height="42" rx="7"/>
+    <rect x="414" y="52" width="360" height="42" rx="7"/>
+    <rect x="26" y="102" width="360" height="42" rx="7"/>
+    <rect x="414" y="102" width="360" height="42" rx="7"/>
+  </g>
+  <g fill="#2b2449" stroke="#b388ff">
+    <rect x="26" y="152" width="360" height="92" rx="7"/>
+    <rect x="414" y="152" width="360" height="42" rx="7"/>
+  </g>
+  <rect x="414" y="202" width="360" height="42" rx="7" fill="#332846" stroke="#ffb74d"/>
+  <g fill="#163735" stroke="#5ddb8a">
+    <rect x="26" y="252" width="360" height="26" rx="7"/>
+    <rect x="414" y="252" width="360" height="26" rx="7"/>
+  </g>
+  <g text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#e8eeff">
+    <text x="206" y="34" font-size="19" font-weight="700">Тип 1 · Bare-metal</text>
+    <text x="594" y="34" font-size="19" font-weight="700">Тип 2 · Hosted</text>
+    <text x="206" y="79">Приложения гостя</text>
+    <text x="594" y="79">Приложения гостя</text>
+    <text x="206" y="129">Гостевая ОС</text>
+    <text x="594" y="129">Гостевая ОС</text>
+    <text x="206" y="194">Гипервизор</text>
+    <text x="206" y="217" font-size="13" fill="#c3b1e9">ESXi, Hyper-V, Xen</text>
+    <text x="594" y="179">Гипервизор · VirtualBox, Workstation</text>
+    <text x="594" y="229">Хостовая ОС</text>
+    <text x="206" y="270" font-size="13">Аппаратное обеспечение</text>
+    <text x="594" y="270" font-size="13">Аппаратное обеспечение</text>
+  </g>
+</svg>
