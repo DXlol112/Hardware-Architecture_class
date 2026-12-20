@@ -15,8 +15,9 @@
 | 7 | [Материнская плата](lesson_07/class/motherboard.md) | [Сборка и диагностика ПК](lesson_07/hw/hw.md) |
 | 8 | — | [Устройство видеокарты и пропускная способность VRAM](lesson_08/hw/hw.md) |
 | 9 | — | [Блок питания и система охлаждения ПК](lesson_09/hw/hw.md) |
-| 10 | [Практика BIOS/UEFI](lesson_10/class/uefi-practice.md) | — |
+| 10 | [Практика BIOS/UEFI](lesson_10/class/uefi-practice.md) | [Практические задания по BIOS/UEFI](lesson_10/hw/hw.md) |
 | 11 | [Аппаратная виртуализация](lesson_11/class/hardware-virtualization.md) | [Аппаратная виртуализация](lesson_11/hw/Аппаратная%20виртуализация.md) |
+| 12 | [Системы ввода-вывода и интерфейсы](lesson_12/class/io-systems-and-interfaces.md), [Практические задания](lesson_12/class/class.md) | [Интерфейсы передачи данных](lesson_12/hw/hw.md) |
 
 ## Контрольные работы
 
@@ -151,18 +152,130 @@
 │   │   ├── lesson_07/
 │   │   │   ├── motherboard-components.svg
 │   │   │   └── motherboard-connectors.svg
-│   │   └── lesson_10/
-│   │       ├── 01-main.png
-│   │       ├── 02-boot-order.png
-│   │       ├── 03-secure-boot.png
-│   │       ├── 04-supervisor-password.png
-│   │       ├── 05-factory-defaults.png
-│   │       ├── 06-always-on-usb.png
-│   │       ├── 07-storage-menu.png
-│   │       ├── 08-f12-option.png
-│   │       ├── 09-event-log.png
-│   │       └── 10-save-and-exit.png
+│   │   ├── lesson_10/
+│   │   │   ├── 01-main.png
+│   │   │   ├── 02-boot-order.png
+│   │   │   ├── 03-secure-boot.png
+│   │   │   ├── 04-supervisor-password.png
+│   │   │   ├── 05-factory-defaults.png
+│   │   │   ├── 06-always-on-usb.png
+│   │   │   ├── 07-storage-menu.png
+│   │   │   ├── 08-f12-option.png
+│   │   │   ├── 09-event-log.png
+│   │   │   ├── 10-save-and-exit.png
+│   │   │   └── hw/
+│   │   │       ├── 01-virtualization.jpg
+│   │   │       ├── 02-tpm.jpg
+│   │   │       ├── 03-thinkpad-power.jpg
+│   │   │       ├── 04-secure-boot.jpg
+│   │   │       ├── 05a-thinkpad-startup.jpg
+│   │   │       ├── 06-password.jpg
+│   │   │       ├── 07a-thinkpad-config.jpg
+│   │   │       ├── 08-main.jpg
+│   │   │       ├── 09a-thinkpad-defaults.jpg
+│   │   │       └── 10a-save-and-exit.jpg
+│   │   ├── lesson_11/
+│   │   │   ├── before-and-after-vt-x.png
+│   │   │   ├── guest-memory-and-reclaim.svg
+│   │   │   ├── host-and-guest-systems.png
+│   │   │   ├── hyper-threading-layers.png
+│   │   │   ├── hypervisor-resource-sharing.png
+│   │   │   ├── hypervisor-types.svg
+│   │   │   ├── ia32-address-translation.png
+│   │   │   ├── ia32-guest-privilege-levels.png
+│   │   │   ├── iommu-dma-isolation.svg
+│   │   │   ├── mediated-device-access.png
+│   │   │   ├── multitasking-layers.png
+│   │   │   ├── nested-address-translation.svg
+│   │   │   ├── physical-resource-partitioning.png
+│   │   │   ├── ring-aliasing.png
+│   │   │   ├── ring-deprivileging-models.png
+│   │   │   ├── segment-descriptor-screenshot.png
+│   │   │   ├── segment-privilege-check.png
+│   │   │   ├── segment-selectors.png
+│   │   │   ├── server-consolidation.png
+│   │   │   ├── time-multiplexing.png
+│   │   │   ├── vcpu-scheduling.svg
+│   │   │   ├── virtual-disk-paths.svg
+│   │   │   ├── virtual-machine-stack.png
+│   │   │   ├── virtual-network-paths.svg
+│   │   │   ├── virtualization-overview.svg
+│   │   │   ├── vm-and-container-stacks.svg
+│   │   │   ├── vmcs-layout.png
+│   │   │   ├── vmware-virtual-machines.png
+│   │   │   ├── vmx-entry-exit.png
+│   │   │   ├── vmx-lifecycle.png
+│   │   │   ├── vmx-root-non-root.svg
+│   │   │   ├── vt-x-protection-modes.png
+│   │   │   └── x86-protection-rings.png
+│   │   └── lesson_12/
+│   │       ├── asynchronous-bus-timing.png
+│   │       ├── asynchronous-handshake.png
+│   │       ├── asynchronous-parallel-transfer.png
+│   │       ├── asynchronous-serial-character.png
+│   │       ├── bus-arbitration-timing.png
+│   │       ├── bus-architecture-evolution.png
+│   │       ├── bus-transfer-delays.png
+│   │       ├── byte-oriented-frame.png
+│   │       ├── centronics-strobe-and-ack.png
+│   │       ├── computer-io-overview.png
+│   │       ├── computer-io-peripherals.png
+│   │       ├── connection-oriented-transfer.png
+│   │       ├── cpu-peripheral-connection.png
+│   │       ├── hierarchical-bus-arbitration.png
+│   │       ├── historical-pc-bus-layout.png
+│   │       ├── initiator-and-target.png
+│   │       ├── interface-topologies.png
+│   │       ├── interrupt-request-timing.png
+│   │       ├── interrupt-selection.png
+│   │       ├── io-controller-registers.png
+│   │       ├── io-device-blocks.png
+│   │       ├── io-system-blocks.png
+│   │       ├── io-system-structures-slide.png
+│   │       ├── io-system-structures.png
+│   │       ├── lpt-ecp-transfer-timing.png
+│   │       ├── lpt-epp-write-cycle.png
+│   │       ├── module-interconnect-topologies.png
+│   │       ├── multiplexed-bus-read-write.png
+│   │       ├── pci-bus-architecture.png
+│   │       ├── pci-command-codes.png
+│   │       ├── pci-transaction-phases.png
+│   │       ├── peripheral-interfaces-overview.png
+│   │       ├── peripheral-port-read-write.png
+│   │       ├── rs232-asynchronous-frame.png
+│   │       ├── rs232-hardware-flow-control.png
+│   │       ├── rs232-null-modem.png
+│   │       ├── rs232-xon-xoff.png
+│   │       ├── serial-clock-recovery.png
+│   │       ├── serial-synchronization.png
+│   │       ├── synchronous-parallel-transfer.png
+│   │       ├── synchronous-timing-formula.png
+│   │       ├── synchronous-timing-formula.wmf
+│   │       ├── three-bus-read-write.png
+│   │       ├── usb-cable-wiring.png
+│   │       ├── usb-control-transfer-stages.png
+│   │       ├── usb-data-bit-order.png
+│   │       ├── usb-data-packet.png
+│   │       ├── usb-device-address-field.png
+│   │       ├── usb-endpoint-field.png
+│   │       ├── usb-endpoints-and-pipes.png
+│   │       ├── usb-frame-timeline.png
+│   │       ├── usb-handshake-packet.png
+│   │       ├── usb-host-device-layers.png
+│   │       ├── usb-host-to-device.png
+│   │       ├── usb-hub-structure.png
+│   │       ├── usb-in-out-transactions.png
+│   │       ├── usb-interrupt-transaction.png
+│   │       ├── usb-nrzi-encoding.png
+│   │       ├── usb-pid-field.png
+│   │       ├── usb-setup-transaction.png
+│   │       ├── usb-sof-packet.png
+│   │       ├── usb-tiered-star-topology.png
+│   │       ├── usb-token-packet.png
+│   │       ├── usb-transaction-slide-101.png
+│   │       └── usb-transfer-types-reference.png
 │   └── src/
+│       ├── .gitkeep
 │       └── lesson_01/
 │           └── hw.py
 ├── .gitignore
@@ -180,17 +293,23 @@
 │   └── hw/
 │       └── hw_02.md
 ├── lesson_03/
-│   └── class/
-│       └── processor-theory.md
+│   ├── class/
+│   │   └── processor-theory.md
+│   └── hw/
+│       └── .gitkeep
 ├── lesson_04/
-│   └── class/
-│       └── processor-instruction-cycle.md
+│   ├── class/
+│   │   └── processor-instruction-cycle.md
+│   └── hw/
+│       └── .gitkeep
 ├── lesson_05/
 │   ├── class/
 │   │   └── memory-and-memory-management.md
 │   └── hw/
 │       └── hw.md
 ├── lesson_06/
+│   ├── class/
+│   │   └── .gitkeep
 │   └── hw/
 │       └── hw.md
 ├── lesson_07/
@@ -199,19 +318,31 @@
 │   └── hw/
 │       └── hw.md
 ├── lesson_08/
+│   ├── class/
+│   │   └── .gitkeep
 │   └── hw/
 │       └── hw.md
 ├── lesson_09/
+│   ├── class/
+│   │   └── .gitkeep
 │   └── hw/
 │       └── hw.md
 ├── lesson_10/
-│   └── class/
-│       └── uefi-practice.md
+│   ├── class/
+│   │   └── uefi-practice.md
+│   └── hw/
+│       └── hw.md
 ├── lesson_11/
 │   ├── class/
 │   │   └── hardware-virtualization.md
 │   └── hw/
 │       └── Аппаратная виртуализация.md
+├── lesson_12/
+│   ├── class/
+│   │   ├── class.md
+│   │   └── io-systems-and-interfaces.md
+│   └── hw/
+│       └── hw.md
 ├── LICENSE.md
 └── README.md
 ```
