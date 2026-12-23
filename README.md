@@ -23,6 +23,7 @@
 
 - [Контрольная работа № 1](control-test/control-test-01.md)
 - [Контрольная работа № 2](control-test/control-test-02.md)
+- [Зачёт, билет № 9](control-test/bilet-9.md)
 
 ## Структура
 
